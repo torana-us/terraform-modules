@@ -31,6 +31,8 @@ variable "instances" {
   type = map(object({
     performance_insights_enabled = bool
     tier                         = number
+    # 省略したときは var.instance_class を使う
+    instance_class = optional(string)
   }))
 }
 
